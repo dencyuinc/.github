@@ -1,6 +1,6 @@
 <div align="center">
 
-# <img src="https://raw.githubusercontent.com/dencyuinc/assets/main/logo/svg-transparent/DENCYU-logo-light-horizontal.svg" alt="DENCYU Inc." width="400"/>
+# <img src="https://raw.githubusercontent.com/dencyuinc/assets/main/logo/svg/DENCYU-logo-light-horizontal.svg" alt="DENCYU Inc." width="400"/>
 
 ### **Rise Japan as No.1 with AI**
 
