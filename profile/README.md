@@ -1,6 +1,6 @@
 <div align="center">
 
-# <img src="https://raw.githubusercontent.com/dencyuinc/assets/main/logo/svg/DENCYU-logo-light-horizontal.svg" alt="DENCYU Inc." width="400"/>
+# <img src="https://raw.githubusercontent.com/dencyuinc/assets/main/company/logo/svg/DENCYU-logo-light-horizontal.svg" alt="DENCYU Inc." width="400"/>
 
 ### **Rise Japan as No.1 with AI**
 
@@ -134,4 +134,3 @@ FastProto手法でスピード感ある開発を行い、データを集約・�
 Made with ❤️ by DENCYU Inc.
 
 </div>
-
